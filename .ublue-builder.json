@@ -1,0 +1,26 @@
+{
+  "method": "containerfile",
+  "base_image_uri": "ghcr.io/ublue-os/aurora-dx:stable",
+  "base_image_name": "Aurora DX",
+  "repo_name": "aurora-dx-torben",
+  "image_desc": "Aurora DX with personal customizations",
+  "packages": [
+    "kdepim-addons",
+    "kdepim-runtime",
+    "merkuro"
+  ],
+  "copr_repos": [],
+  "services": [],
+  "removed_packages": [],
+  "brew_enabled": false,
+  "signing_enabled": true,
+  "github_user": "Torben2000",
+  "scanned_packages": [
+    "kdepim-addons",
+    "kdepim-runtime",
+    "merkuro"
+  ],
+  "scanned_removed": [],
+  "tool_version": "0.8-beta",
+  "state_version": 1
+}
